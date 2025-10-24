@@ -1,0 +1,5 @@
+    Cài các thư viện:
+- pip install opencv-python
+- pip install numpy
+- pip install pytesseract
+- pip install imutils
