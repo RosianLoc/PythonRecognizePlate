@@ -1,5 +1,6 @@
-    Cài các thư viện:
-- pip install opencv-python
-- pip install numpy
-- pip install pytesseract
-- pip install imutils
+ultralytics
+vietocr
+torch
+opencv-python
+pillow
+sqlite3-binary

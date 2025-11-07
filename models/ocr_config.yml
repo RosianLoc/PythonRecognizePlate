@@ -1,0 +1,18 @@
+# config_ocr.yml
+
+ocr:
+  engine: "vietocr"          # Chọn OCR engine: easyocr, tesseract, vietocr
+  languages: ["en"]          # Ngôn ngữ, ví dụ ["en"] hoặc ["en","vi"]
+  gpu: true                  # True = dùng GPU, False = CPU
+  contrast_enhance: true     # Tăng độ tương phản ảnh trước OCR
+  resize_factor: 2           # Resize ảnh lên trước OCR
+  threshold_method: "otsu"   # Phương pháp nhị phân hóa: otsu, adaptive, none
+
+preprocessing:
+  gray: true                 # Chuyển ảnh sang grayscale
+  denoise: true              # Lọc nhiễu ảnh
+  morph: false               # Dùng morphological operations (optional)
+
+output:
+  save_cropped: true         # Lưu ảnh biển số đã crop
+  show_result: true          # Hiển thị ảnh + kết quả OCR
